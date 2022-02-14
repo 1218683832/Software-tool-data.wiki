@@ -15,17 +15,21 @@ Usage: Press ALT + Insert (or your equivalent keybinding for code generation) in
 在Android Studio中请求、调试接口<br/>
 For open viewer go to View > JSONViewer<br/><br/>
 3、代码审查的功能（Analyze-Inspect Code…）<br/><br/>
-5、PermissionsDispatcher plugin<br/>
+5、PermissionsDispatcher<br/>
 自动生成6.0权限的代码<br/><br/>
-6、Codota<br/>
+6、tabnine<br/>
 搜索最好的Android代码。(Studio里面直接可以搜到此插件)<br/>
 https://www.tabnine.com/?from=codota<br/><br/>
-7、Exynap<br/>
-Exynap 一个帮助开发者自动生成样板代码的 AndroidStudio 插件<br/>
-http://exynap.com/<br/>
-请注意，命令总是以动词开头。<br/>
-There are only two cases when Exynap does not require a new line:<br/>
-Case #1: When the selected variable is to be used for instance method calls..<br/>
-Case #2: When the evaluated result of Exynap needs to be assigned to a variable.<br/>
-如果您的命令（例如“计算生命的答案”）无法被 Exynap 解释，您可以按“ Ctrl + Enter”触发 Google 搜索。Exynap 仅帮助您实现基于 Android 平台 API 的代码。尚不支持外部库和“核心”Java API。<br/>
-注意：您始终可以使用常规撤消快捷键 ( Ctrl + Z)撤消代码插入<br/><br/>
+7、Alibaba Java Coding Guidelines<br/>
+https://plugins.jetbrains.com/plugin/10046-alibaba-java-coding-guidelines<br/>
+Alibaba Java Coding Guidelines plugin support.<br/><br/>
+8、generates Kotlin data classes from JSON<br/>
+Right click on package -> Generate class from JSON -> Copy json, type class name -> Check field names and types -> Generate<br/><br/>
+9、Android Drawable Preview<br/>
+Render drawable instead of default icon. Supports binary and vector images<br/><br/>
+10、Translation<br/><br/>
+11、AndroidSourceViewer<br/>
+Android Studio 在线查看 Android 和 Java 指定版本源码插件<br/>
+支持查看 Android / Java 任意版本源码<br/>
+支持对比 Android / Java 任意两个版本源码差异<br/>
+支持 Android 官网文档查看和方法定位<br/><br/>
