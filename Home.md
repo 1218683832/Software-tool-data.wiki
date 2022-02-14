@@ -24,12 +24,22 @@ https://www.tabnine.com/?from=codota<br/><br/>
 https://plugins.jetbrains.com/plugin/10046-alibaba-java-coding-guidelines<br/>
 Alibaba Java Coding Guidelines plugin support.<br/><br/>
 8、generates Kotlin data classes from JSON<br/>
-Right click on package -> Generate class from JSON -> Copy json, type class name -> Check field names and types -> Generate<br/><br/>
+Usage:Right click on package -> Generate class from JSON -> Copy json, type class name -> Check field names and types -> Generate<br/><br/>
 9、Android Drawable Preview<br/>
 Render drawable instead of default icon. Supports binary and vector images<br/><br/>
 10、Translation<br/><br/>
 11、AndroidSourceViewer<br/>
+https://plugins.jetbrains.com/plugin/10187-androidsourceviewer<br/>
 Android Studio 在线查看 Android 和 Java 指定版本源码插件<br/>
 支持查看 Android / Java 任意版本源码<br/>
 支持对比 Android / Java 任意两个版本源码差异<br/>
-支持 Android 官网文档查看和方法定位<br/><br/>
+支持 Android 官网文档查看和方法定位<br/>
+
+Usage:选中类名 -> 右键 -> 
+四个可选（1.View Android Source
+2.Diff Android Source
+3.Android Developer Reference
+4.Android Source Search）<br/><br/>
+12、SelectorChapek for Android
+通过资源文件命名自动生成Selector文件。
+Usage:Right click on package -> Generate Android Selectors<br/><br/>
