@@ -34,12 +34,32 @@ Android Studio 在线查看 Android 和 Java 指定版本源码插件<br/>
 支持查看 Android / Java 任意版本源码<br/>
 支持对比 Android / Java 任意两个版本源码差异<br/>
 支持 Android 官网文档查看和方法定位<br/>
-
 Usage:选中类名 -> 右键 -> 
 四个可选（1.View Android Source
 2.Diff Android Source
 3.Android Developer Reference
 4.Android Source Search）<br/><br/>
-12、SelectorChapek for Android
-通过资源文件命名自动生成Selector文件。
+12、SelectorChapek for Android<br/>
+通过资源文件命名自动生成Selector文件。<br/>
 Usage:Right click on package -> Generate Android Selectors<br/><br/>
+13、Android Postfix Completion<br/>
+可根据后缀快速完成代码，这个属于拓展吧，系统已经有这些功能，如sout、notnull等，这个插件在原有的基础上增添了一些新的功能br/>
+https://plugins.jetbrains.com/plugin/7775-android-postfix-completion<br/>
+.toast<br/>
+Create and show Toast<br/>
+Toast.makeText(context, expr, Toast.LENGTH_SHORT).show();<br/>
+.log<br/>
+Log<br/>
+Log.d("log", expr);<br/>
+.logd<br/>
+If BuildConfig.DEBUG is true, Log message.<br/>
+Log.d("log", expr);<br/>
+.find<br/>
+Typed FindView<br/>
+(ViewType) findViewById(expr);<br/>
+.isemp<br/>
+isEmpty<br/>
+TextUtils.isEmpty(expr);<br/>
+.vg<br/>
+? View.VISIBLE : View.GONE;<br/>
+(expr) ? View.VISIBLE : View.GONE;<br/>
