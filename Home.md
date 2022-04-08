@@ -66,3 +66,15 @@ TextUtils.isEmpty(expr);<br/>
 14、Android Localizationer<br/>
 可用于将项目中的 string 资源自动翻译为其他语言的 Android Studio/IntelliJ IDEA 插件<br/>
 https://plugins.jetbrains.com/plugin/7629-android-localizationer<br/><br/>
+
+三、最完整 python 库整理<br/>
+1、<br/>
+import requests<br/>
+import cookiejar<br/>
+import BeautifulSoup<br/>
+import lxml<br/>
+
+2、<br/>
+谷歌浏览器安装xpath使用<br/>
+谷歌浏览的插件，目的是可以定位到具体的元素中，实时验证xpath是不是正确<br/>
+谷歌插件下载位置：https://chrome.google.com/webstore/search/xpath%20helper<br/>
