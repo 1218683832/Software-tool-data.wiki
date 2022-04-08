@@ -73,6 +73,7 @@ import requests<br/>
 import cookiejar<br/>
 import BeautifulSoup<br/>
 import lxml<br/>
+import pyquery<br/>
 
 2、<br/>
 谷歌浏览器安装xpath使用<br/>
