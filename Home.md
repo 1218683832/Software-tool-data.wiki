@@ -278,3 +278,14 @@ WikiTeam – 下载和保存wikis的工具。<br/>
 谷歌浏览器安装xpath使用<br/>
 谷歌浏览的插件，目的是可以定位到具体的元素中，实时验证xpath是不是正确<br/>
 谷歌插件下载位置：https://chrome.google.com/webstore/search/xpath%20helper<br/>
+
+9、Matplotlib <br/>
+Matplotlib 是一个非常强大的 Python 画图工具，我们可以使用该工具将很多数据通过图表的形式更直观的呈现出来。<br/>
+Matplotlib 可以绘制线图、散点图、等高线图、条形图、柱状图、3D 图形、甚至是图形动画等等。<br/>
+Matplotlib 通常与 NumPy 和 SciPy（Scientific Python）一起使用，这种组合广泛用于替代 MatLab，是一个强大的科学计算环境，有助于我们通过 Python 学习数据科学或者机器学习。<br/>
+SciPy 是一个开源的 Python 算法库和数学工具包。<br/>
+SciPy 包含的模块有最优化、线性代数、积分、插值、特殊函数、快速傅里叶变换、信号处理和图像处理、常微分方程求解和其他科学与工程中常用的计算。<br/>
+NumPy 是 Python 语言的一个扩展程序库，支持大量的维度数组与矩阵运算，此外也针对数组运算提供大量的数学函数库。<br/>
+
+10、图形用户界面工具包<br/>
+Tkinter, wxPython, Qt 或 GTK+ 向应用程序嵌入式绘图提供了应用程序接口<br/>
