@@ -289,3 +289,6 @@ NumPy 是 Python 语言的一个扩展程序库，支持大量的维度数组与
 
 10、图形用户界面工具包<br/>
 Tkinter, wxPython, Qt 或 GTK+ 向应用程序嵌入式绘图提供了应用程序接口<br/>
+
+11、Flask，Flask 是一个使用 Python 语言编写的 Web 框架，它可以让你高效的编写 Web 程序<br/>
+https://read.helloflask.com/c0-preface<br/>
