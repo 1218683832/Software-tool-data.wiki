@@ -293,4 +293,6 @@ Tkinter, wxPython, Qt 或 GTK+ 向应用程序嵌入式绘图提供了应用程�
 11、Flask，Flask 是一个使用 Python 语言编写的 Web 框架，它可以让你高效的编写 Web 程序<br/>
 https://read.helloflask.com/c0-preface<br/>
 
-12、itchat ：实现微信API相关接口
+12、itchat ：实现微信API相关接口<br/>
+
+13、使用itchat-uos，2017年后，新注册的微信基本登录不了网页版，itchat-uos版本利用统信UOS的网页版微信，可以让你绕过网页微信的登录限制。你只需要执行下条命令便能复活itchatpip install itchat-uos然后再import itchat就可以使用了<br/>
