@@ -65,7 +65,10 @@ TextUtils.isEmpty(expr);<br/>
 (expr) ? View.VISIBLE : View.GONE;<br/><br/>
 14、Android Localizationer<br/>
 可用于将项目中的 string 资源自动翻译为其他语言的 Android Studio/IntelliJ IDEA 插件<br/>
-https://plugins.jetbrains.com/plugin/7629-android-localizationer<br/><br/>
+https://plugins.jetbrains.com/plugin/7629-android-localizationer<br/>
+15、GitHub Copilot<br/>
+https://copilot.github.com/<br/>
+16、Alibaba Cloud AI Coding Assistant <br/>
 
 三、最完整 python 库整理<br/>
 1、史上最全 Python 爬虫工具列表大全，赶快收藏一波<br/>
